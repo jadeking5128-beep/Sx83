@@ -1,12 +1,42 @@
-.page{min-height:100vh;background:#111210;color:#e9e7df;padding:0 clamp(16px,4vw,64px) 30px;font-family:"Manrope",ui-sans-serif,system-ui,sans-serif;position:relative;overflow:hidden}
-.page:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 82% 0%,#b8aa8e0c,transparent 44%)}
-.header{min-height:82px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #3a3a34;max-width:1540px;margin:auto;position:relative;z-index:2}
-.brand{display:flex;align-items:center;gap:12px;color:#e9e7df;text-decoration:none;font-size:11px;font-weight:800;letter-spacing:1.8px;white-space:nowrap}.brand small{display:block;margin-top:4px;color:#929187;font:8px "IBM Plex Mono",monospace;letter-spacing:1px}
-.mark{width:42px;height:42px;border:1px solid #a99b7e;display:grid;place-items:center;color:#e9e7df;font:400 17px "DM Serif Display",Georgia,serif;position:relative;background:#1b1c18}.mark:after{content:"";position:absolute;inset:5px;border:1px solid #a99b7e55}.mark span{position:absolute;right:3px;top:2px;color:#b8aa8e;font:7px "IBM Plex Mono",monospace}
-.nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.55vw,22px);flex:1;flex-wrap:wrap}.nav a{color:#aaa99f;text-decoration:none;font:500 8px "IBM Plex Mono",monospace;letter-spacing:.55px;transition:color .18s}.nav a:hover{color:#e9e7df}
-.account{display:flex;align-items:center;gap:12px;color:#d0cec4;font-size:10px;white-space:nowrap}.account button{padding:9px 11px;border:1px solid #55554c;background:transparent;color:#e9e7df;font:8px "IBM Plex Mono",monospace;letter-spacing:.6px;cursor:pointer;transition:border-color .2s,color .2s}.account button:hover{border-color:#b8aa8e;color:#d2c7b1}
-.content{max-width:1280px;margin:0 auto;padding:62px 0 34px;position:relative;z-index:1}.eyebrow{color:#b8aa8e;font:8px "IBM Plex Mono",monospace;letter-spacing:1.5px}.content h1{margin:15px 0 12px;font:400 clamp(40px,5.2vw,66px)/1.04 "DM Serif Display",Georgia,serif;letter-spacing:-.04em}.description{max-width:780px;color:#aaa99f;font-size:13px;line-height:1.85;margin:0 0 38px}
-.footer{max-width:1280px;margin:48px auto 0;padding-top:18px;border-top:1px solid #3a3a34;color:#89877d;font:8px "IBM Plex Mono",monospace;letter-spacing:.8px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-.loading{min-height:100vh;display:grid;place-items:center;background:#111210;color:#b8aa8e;font:9px "IBM Plex Mono",monospace;letter-spacing:1.5px}
+.page{min-height:100vh;background:#171817;color:#eee9df;padding:0 clamp(16px,4vw,52px) 30px;font-family:Manrope,ui-sans-serif,system-ui,sans-serif;position:relative;overflow:hidden}
+.page:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 78% 0%,#51402d24,transparent 42%)}
+.header{min-height:82px;display:flex;align-items:center;gap:28px;border-bottom:1px solid #41423b;max-width:1500px;margin:auto;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;color:#eee9df;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:1.8px;white-space:nowrap}.brand small{display:block;margin-top:4px;color:#aaa69b;font:8px "IBM Plex Mono",monospace;letter-spacing:1px}
+.mark{width:42px;height:42px;border:1px solid #b6a78d;display:grid;place-items:center;color:#eee9df;font:400 17px "DM Serif Display",Georgia,serif;position:relative;background:#292a25}.mark:after{content:"";position:absolute;inset:5px;border:1px solid #b6a78d55}.mark span{position:absolute;right:3px;top:2px;color:#bd705d;font:7px "IBM Plex Mono",monospace}
+.nav{display:flex;align-items:center;justify-content:center;gap:clamp(10px,1.7vw,24px);flex:1;flex-wrap:wrap}.nav a{color:#b9b4a9;text-decoration:none;font:500 8px "IBM Plex Mono",monospace;letter-spacing:.5px}.nav a:hover{color:#e1b6a5}
+.account{display:flex;align-items:center;gap:12px;color:#d0cabe;font-size:10px;white-space:nowrap}.account button{padding:9px 11px;border:1px solid #5a594f;background:transparent;color:#eee9df;font:8px "IBM Plex Mono",monospace;letter-spacing:.6px;cursor:pointer}.account button:hover{border-color:#bd705d;color:#e1b6a5}
+.content{max-width:1220px;margin:0 auto;padding:58px 0 30px;position:relative;z-index:1}.eyebrow{color:#d29a83;font:8px "IBM Plex Mono",monospace;letter-spacing:1.5px}.content h1{margin:14px 0 11px;font:400 clamp(38px,5vw,62px)/1.05 "DM Serif Display",Georgia,serif;letter-spacing:-.7px}.description{max-width:760px;color:#b9b4a9;font-size:13px;line-height:1.8;margin:0 0 34px}
+.footer{max-width:1220px;margin:48px auto 0;padding-top:18px;border-top:1px solid #41423b;color:#aaa69b;font:8px "IBM Plex Mono",monospace;letter-spacing:.8px;display:flex;justify-content:space-between;gap:15px;position:relative;z-index:1}
+.loading{min-height:100vh;display:grid;place-items:center;background:#171817;color:#d6c4a5;font:9px "IBM Plex Mono",monospace;letter-spacing:1.4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:#41423b;border:1px solid #41423b}.card{padding:22px;background:#22231f;border:0;border-radius:0}.card small{color:#d29a83;font:8px "IBM Plex Mono",monospace;letter-spacing:1px}.card h2{margin:12px 0 8px;font:400 21px "DM Serif Display",Georgia,serif}.card p{margin:0;color:#b9b4a9;font-size:11px;line-height:1.75}.card a{display:inline-block;margin-top:16px;color:#d6c4a5;text-decoration:none;font:8px "IBM Plex Mono",monospace}
+.stat{font:400 36px "DM Serif Display",Georgia,serif;color:#eee9df;margin:10px 0}
+.list{display:grid;gap:1px;margin-top:26px;background:#41423b;border:1px solid #41423b}.row{padding:20px 22px;border:0;background:#22231f}.row h3{margin:11px 0 7px;font:400 21px "DM Serif Display",Georgia,serif;color:#eee9df}.row p{margin:0;color:#b9b4a9;font-size:11px;line-height:1.8;white-space:pre-wrap}.meta{display:flex;gap:12px;align-items:center;margin-top:11px;color:#aaa69b;font:8px "IBM Plex Mono",monospace}.badge{border:1px solid #765344;color:#e1b6a5;padding:4px 7px;font:8px "IBM Plex Mono",monospace}
+.form{display:grid;gap:12px;padding:22px;border:1px solid #41423b;background:#22231f;margin:22px 0}.form label{display:grid;gap:7px;color:#d0cabe;font:8px "IBM Plex Mono",monospace;letter-spacing:.7px}.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #55544a;background:#191a17;color:#eee9df;border-radius:0;font:12px Manrope,system-ui,sans-serif}.form textarea{min-height:110px;resize:vertical}.form input:focus,.form textarea:focus,.form select:focus{outline:1px solid #bd705d;border-color:#bd705d}.form button{justify-self:start;padding:12px 17px;border:1px solid #bd705d;background:#bd705d;color:#fff8ef;font:8px "IBM Plex Mono",monospace;letter-spacing:.7px;cursor:pointer}.notice{padding:14px;border:1px solid #765344;color:#e1b6a5;font-size:10px;margin:14px 0;background:#2b2721}
+@media(max-width:900px){.header{align-items:flex-start;flex-wrap:wrap;padding:16px 0}.nav{order:3;justify-content:flex-start;flex-basis:100%;padding-bottom:7px}.account{margin-left:auto}.page{padding:0 16px 24px}}
+@media(max-width:520px){.content{padding-top:38px}.account span{display:none}.footer{flex-direction:column}.nav{gap:13px}.nav a{font-size:8px}}
+
+.page{background:#111210;color:#e9e7df}
+.page:before{background:radial-gradient(ellipse at 82% 0%,#b8aa8e0c,transparent 44%)}
+.header{border-color:#3d3d35}
+.brand{color:#e9e7df;font-size:11px}
+.brand small{color:#89877d}
+.mark{border-color:#a99b7e;background:#1b1c18;color:#e9e7df}
+.mark:after{border-color:#a99b7e55}.mark span{color:#b8aa8e}
+.nav a{color:#aaa99f}.nav a:hover{color:#e9e7df}
+.account{color:#d0cec4}.account button{border-color:#55554c;color:#e9e7df}.account button:hover{border-color:#b8aa8e;color:#d2c7b1}
+.content h1,.card h2,.row h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400}
+.eyebrow,.card small,.meta,.badge{color:#b8aa8e}
+.description,.card p,.row p{color:#aaa99f}
+.footer{border-color:#3d3d35;color:#89877d}
+.grid,.list{background:#3d3d35;border-color:#3d3d35;gap:1px}
+.card,.row,.form{background:#191a16;border-color:#3d3d35;border-radius:2px}
+.card a{color:#d2c7b1}
+.stat{color:#e9e7df}
+.form label{color:#c9c5b8}
+.form input,.form textarea,.form select{background:#111210;border-color:#4a493f;color:#e9e7df;border-radius:2px}
+.form input:focus,.form textarea:focus,.form select:focus{outline:1px solid #b8aa8e;border-color:#b8aa8e}
+.form button{background:#b8aa8e;border-color:#b8aa8e;color:#171813}
+.badge{border-color:#6b6557;color:#d2c7b1}
+.notice{background:#1d1e19;border-color:#6b6557;color:#d2c7b1}
 @media(max-width:1120px){.header{gap:18px;flex-wrap:wrap;padding:15px 0}.nav{order:3;flex-basis:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:3px 0 8px}.nav a{white-space:nowrap}.account{margin-left:auto}}
-@media(max-width:650px){.page{padding:0 16px 24px}.header{gap:12px}.brand{font-size:10px}.mark{width:38px;height:38px}.account{font-size:9px}.account button{padding:8px}.content{padding:44px 0 20px}.content h1{font-size:clamp(36px,10vw,52px)}.description{font-size:12px;margin-bottom:28px}.footer{margin-top:34px;flex-direction:column;line-height:1.7}}
+@media(max-width:650px){.page{padding:0 16px 24px}.brand{font-size:10px}.mark{width:38px;height:38px}.content{padding:44px 0 20px}.content h1{font-size:clamp(36px,10vw,52px)}.description{font-size:12px;margin-bottom:28px}.footer{margin-top:34px;flex-direction:column;line-height:1.7}}
