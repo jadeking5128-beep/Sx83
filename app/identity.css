@@ -64,3 +64,45 @@ html,body{background:#111210;color:#e9e7df}body{font-family:var(--sans)}a{transi
 .page-transition .brand:hover .seal,.page-transition .brand:hover .mark{transform:rotate(-7deg) scale(1.035);border-color:#d2c7b1}
 ::selection{background:#b8aa8e;color:#111210}
 @media(prefers-reduced-motion:reduce){.page-transition,.page-transition:before,.page-transition:after,.page-transition h1,.page-transition h2,.page-transition p,.page-transition .description,.page-transition .intro,.page-transition .sectionHead,.page-transition .notice,.page-transition .section,.page-transition .bottom{animation:none!important;filter:none!important;clip-path:none!important;transform:none!important;opacity:1!important}.page-transition *, .page-transition *:before,.page-transition *:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* CINEMATIC PASS II — depth, typography, image and interaction choreography */
+:root{--sx-ease:cubic-bezier(.19,1,.22,1);--sx-duration:720ms}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-kerning:normal;text-rendering:optimizeLegibility}
+.page-transition{overflow:clip;animation-duration:1050ms}
+.page-transition h1{animation-duration:1250ms;animation-delay:90ms}
+.page-transition h2{animation-duration:980ms;animation-delay:150ms}
+.page-transition h3{animation:sx-subhead-track 900ms var(--sx-ease) 230ms both}
+@keyframes sx-subhead-track{0%{opacity:0;transform:translateY(10px);letter-spacing:.06em}100%{opacity:1;transform:none;letter-spacing:inherit}}
+.page-transition h1,.page-transition h2,.page-transition h3{ text-wrap:balance }
+.page-transition p{ text-wrap:pretty }
+.page-transition img,.page-transition video,.page-transition picture{display:block}
+.page-transition img{transition:filter 900ms var(--sx-ease),transform 1100ms var(--sx-ease),opacity 900ms var(--sx-ease);animation:sx-image-develop 1200ms var(--sx-ease) both}
+@keyframes sx-image-develop{0%{opacity:0;filter:grayscale(1) blur(8px);transform:scale(1.035)}100%{opacity:1;filter:grayscale(.18) blur(0);transform:scale(1)}}
+.page-transition a img{will-change:transform}
+.page-transition a:hover img{transform:scale(1.025);filter:grayscale(0) contrast(1.04)}
+.page-transition button:hover,.page-transition .primary:hover,.page-transition .primary-button:hover,.page-transition .secondary:hover,.page-transition .secondary-button:hover{transform:translateY(-2px)}
+.page-transition button:active,.page-transition .primary:active,.page-transition .primary-button:active,.page-transition .secondary:active,.page-transition .secondary-button:active{transform:translateY(0) scale(.985)}
+.page-transition :focus-visible{outline:2px solid #d2c7b1!important;outline-offset:4px!important}
+.page-transition input,.page-transition textarea,.page-transition select{transition:border-color .3s ease,background .3s ease,box-shadow .3s ease}
+.page-transition input:focus,.page-transition textarea:focus,.page-transition select:focus{box-shadow:0 0 0 3px #b8aa8e1c}
+.page-transition hr{border:0;border-top:1px solid #3d3d35;transform-origin:left;animation:sx-rule-draw 1100ms var(--sx-ease) both}
+@keyframes sx-rule-draw{from{transform:scaleX(0);opacity:.3}to{transform:scaleX(1);opacity:1}}
+.page-transition .card,.page-transition .source-card,.page-transition .project,.page-transition .panel,.page-transition .stat-card{transition:transform .55s var(--sx-ease),border-color .45s ease,background .45s ease,box-shadow .45s ease}
+.page-transition .card:hover,.page-transition .source-card:hover,.page-transition .project:hover,.page-transition .panel:hover{border-color:#a99b7e!important;box-shadow:0 18px 48px #0003!important}
+.page-transition .card:before,.page-transition .source-card:before{transition:opacity .65s var(--sx-ease),transform .8s var(--sx-ease)}
+.page-transition .card:hover:before,.page-transition .source-card:hover:before{transform:scale(1.08)}
+.page-transition .nav a,.page-transition .sx-community-top nav a{transition:color .3s ease,letter-spacing .4s var(--sx-ease)}
+.page-transition .nav a:after,.page-transition .sx-community-top nav a:after{transition:right .45s var(--sx-ease),width .45s var(--sx-ease)}
+.page-transition ::selection{background:#c1b398;color:#111210}
+.page-transition .hero h1 em{display:inline-block;transition:color .6s ease,text-shadow .6s ease}
+.page-transition .hero:hover h1 em{color:#e0d3b8;text-shadow:0 0 34px #b8aa8e22}
+.page-transition .orbit{animation-duration:12s}
+.page-transition .orbit:after{animation-duration:58s}
+.page-transition .footer,.page-transition .sx-community-footer{letter-spacing:.12em}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .page-transition,.page-transition *,.page-transition *:before,.page-transition *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .page-transition img{filter:none!important;transform:none!important;opacity:1!important}
+}
