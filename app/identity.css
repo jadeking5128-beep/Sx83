@@ -21,3 +21,17 @@ html,body{background:#111210;color:#e9e7df}body{font-family:var(--sans)}a{transi
 .sx-constitution-seal,.sx-seal-ring{border-color:#a99b7e!important;background:#1b1c18!important;color:#d2c7b1!important}
 @media(max-width:700px){.sx-community-top{gap:12px!important;flex-wrap:wrap!important}.sx-community-top nav{width:100%;overflow-x:auto!important;white-space:nowrap!important}.sx-community-top nav a{white-space:nowrap!important}.sx-community-footer{gap:10px!important;flex-direction:column!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.sx-auth-page{min-height:100vh;background:#111210!important;color:#e9e7df!important;font-family:"Manrope",sans-serif!important}
+.sx-auth-grid{opacity:.35!important;background-image:linear-gradient(90deg,#b8aa8e0a 1px,transparent 1px),linear-gradient(#b8aa8e0a 1px,transparent 1px)!important;background-size:56px 56px!important}
+.sx-auth-card{background:#191a16!important;border:1px solid #4a493f!important;border-radius:2px!important;box-shadow:none!important}
+.sx-auth-card h1{font:400 clamp(36px,5vw,52px)/1.05 "DM Serif Display",Georgia,serif!important;color:#e9e7df!important}
+.sx-auth-intro{color:#aaa99f!important;line-height:1.85!important}
+.sx-auth-form label{color:#b8aa8e!important;font:8px "IBM Plex Mono",monospace!important;letter-spacing:1px!important}
+.sx-auth-form input{background:#111210!important;border:1px solid #4a493f!important;border-radius:2px!important;color:#e9e7df!important}
+.sx-auth-form input:focus{border-color:#b8aa8e!important;outline:1px solid #b8aa8e!important}
+.sx-gold-button{background:#b8aa8e!important;border:1px solid #b8aa8e!important;color:#171813!important;border-radius:2px!important}
+.sx-gold-button:hover{background:#c9bda5!important}
+.sx-auth-foot,.sx-auth-terms{color:#89877d!important}
+.sx-auth-terms a,.sx-back-link{color:#d2c7b1!important}
+.sx-alert.error{background:#251c19!important;border-color:#74514a!important;color:#e2b8aa!important}
