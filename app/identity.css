@@ -35,3 +35,32 @@ html,body{background:#111210;color:#e9e7df}body{font-family:var(--sans)}a{transi
 .sx-auth-foot,.sx-auth-terms{color:#89877d!important}
 .sx-auth-terms a,.sx-back-link{color:#d2c7b1!important}
 .sx-alert.error{background:#251c19!important;border-color:#74514a!important;color:#e2b8aa!important}
+
+/* CINEMATIC MOTION SYSTEM — restrained, editorial, accessible */
+.page-transition{position:relative;isolation:isolate;min-height:100vh;animation:sx-scene-enter 900ms cubic-bezier(.18,.72,.2,1) both}
+.page-transition:before{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;background:linear-gradient(180deg,#d2c7b1 0%,#d2c7b1 48%,transparent 48%,transparent 100%);transform:scaleY(1);transform-origin:top;animation:sx-shutter-open 1050ms cubic-bezier(.76,0,.18,1) both;mix-blend-mode:screen;opacity:.075}
+.page-transition:after{content:"";position:fixed;inset:0;z-index:79;pointer-events:none;background:radial-gradient(ellipse at 50% 40%,transparent 30%,#0506059c 100%);opacity:.22;animation:sx-vignette-in 1300ms ease both}
+@keyframes sx-scene-enter{0%{opacity:0;filter:blur(7px);transform:translateY(12px) scale(1.008)}55%{opacity:1;filter:blur(0);transform:translateY(0) scale(1)}100%{opacity:1;filter:blur(0);transform:none}}
+@keyframes sx-shutter-open{0%{transform:scaleY(1);opacity:.65}100%{transform:scaleY(0);opacity:0}}
+@keyframes sx-vignette-in{0%{opacity:.65}100%{opacity:.22}}
+.page-transition h1{animation:sx-title-reveal 1050ms cubic-bezier(.2,.75,.18,1) 100ms both}
+.page-transition h2{animation:sx-type-rise 850ms cubic-bezier(.2,.75,.18,1) 180ms both}
+.page-transition p,.page-transition .description,.page-transition .intro{animation:sx-copy-reveal 900ms cubic-bezier(.2,.75,.18,1) 260ms both}
+@keyframes sx-title-reveal{0%{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(22px);letter-spacing:.015em;filter:blur(5px)}100%{opacity:1;clip-path:inset(0 0 0 0);transform:none;letter-spacing:inherit;filter:blur(0)}}
+@keyframes sx-type-rise{0%{opacity:0;transform:translateY(14px);filter:blur(3px)}100%{opacity:1;transform:none;filter:blur(0)}}
+@keyframes sx-copy-reveal{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+.page-transition a:not(.primary):not(.secondary){text-decoration-thickness:1px;text-underline-offset:4px}
+.page-transition .nav a{position:relative;transition:color .28s ease,letter-spacing .35s ease}
+.page-transition .nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:#b8aa8e;transition:right .35s cubic-bezier(.2,.7,.2,1)}
+.page-transition .nav a:hover{letter-spacing:1.15px}.page-transition .nav a:hover:after{right:0}
+.page-transition button,.page-transition .primary,.page-transition .secondary{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.page-transition .card,.page-transition .row,.page-transition .project,.page-transition .sx-constitution-article{transform-origin:50% 85%;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .35s ease,background .35s ease}
+.page-transition .card:hover,.page-transition .sx-constitution-article:hover{transform:translateY(-5px)}
+.page-transition .sectionHead,.page-transition .notice,.page-transition .section,.page-transition .bottom{animation:sx-section-arrive 900ms cubic-bezier(.2,.75,.18,1) both}
+.page-transition .section:nth-of-type(2){animation-delay:90ms}.page-transition .section:nth-of-type(3){animation-delay:160ms}
+@keyframes sx-section-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.page-transition .heroAside{overflow:hidden}.page-transition .orbit{filter:drop-shadow(0 0 28px #b8aa8e12)}
+.page-transition .seal,.page-transition .mark{transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .3s ease}
+.page-transition .brand:hover .seal,.page-transition .brand:hover .mark{transform:rotate(-7deg) scale(1.035);border-color:#d2c7b1}
+::selection{background:#b8aa8e;color:#111210}
+@media(prefers-reduced-motion:reduce){.page-transition,.page-transition:before,.page-transition:after,.page-transition h1,.page-transition h2,.page-transition p,.page-transition .description,.page-transition .intro,.page-transition .sectionHead,.page-transition .notice,.page-transition .section,.page-transition .bottom{animation:none!important;filter:none!important;clip-path:none!important;transform:none!important;opacity:1!important}.page-transition *, .page-transition *:before,.page-transition *:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
