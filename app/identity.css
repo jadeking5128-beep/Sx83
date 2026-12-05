@@ -1,0 +1,23 @@
+:root{color-scheme:dark;--bg:#111210;--surface:#191a16;--surface-2:#20211c;--surface-3:#292a23;--line:#3d3d35;--line-soft:#303129;--text:#e9e7df;--muted:#aaa99f;--subtle:#89877d;--silver:#d2c7b1;--red:#a75e56;--red-soft:#352522;--green:#91a18d;--mono:"IBM Plex Mono",ui-monospace,monospace;--sans:"Manrope",ui-sans-serif,system-ui,sans-serif;--display:"DM Serif Display",Georgia,serif}
+html,body{background:#111210;color:#e9e7df}body{font-family:var(--sans)}a{transition:color .18s,border-color .18s,background .18s}
+.panel,.stat-card,.source-card,.camera-card,.project,.imagery-panel,.analyst-main,.analyst-side,.source-viewer{border-radius:2px!important;box-shadow:none!important}
+.primary-button{background:#b8aa8e!important;border-color:#b8aa8e!important;color:#171813!important}.primary-button:hover{background:#c9bda5!important}.secondary-button{border-radius:2px!important}
+.sx-community-top{background:#111210!important;border-bottom:1px solid #3d3d35!important;color:#e9e7df!important}
+.sx-community-brand{color:#e9e7df!important;font-family:"Manrope",sans-serif!important;letter-spacing:1.6px!important}
+.sx-community-brand small{color:#89877d!important}
+.sx-mark{background:#1b1c18!important;border-color:#a99b7e!important;color:#e9e7df!important;border-radius:0!important}
+.sx-mark b{color:#b8aa8e!important}
+.sx-community-top nav a,.sx-constitution-nav a{color:#aaa99f!important;font-family:"IBM Plex Mono",monospace!important;letter-spacing:.7px!important}
+.sx-community-top nav a:hover,.sx-constitution-nav a:hover{color:#e9e7df!important}
+.sx-community-footer{border-top:1px solid #3d3d35!important;color:#89877d!important}
+.sx-community-footer a{color:#c1b398!important}
+.sx-constitution-page{background:#111210!important;color:#e9e7df!important}
+.sx-constitution-shell{color:#e9e7df!important}
+.sx-constitution-hero,.sx-constitution-preamble,.sx-constitution-note{background:#191a16!important;border-color:#3d3d35!important;border-radius:2px!important;box-shadow:none!important}
+.sx-constitution-hero h1,.sx-constitution-preamble h2,.sx-constitution-article h2{font-family:"DM Serif Display",Georgia,serif!important;font-weight:400!important}
+.sx-constitution-hero h1 span,.sx-constitution-overline,.sx-constitution-group-head,.sx-article-number{color:#b8aa8e!important}
+.sx-constitution-index,.sx-constitution-articles{background:transparent!important;border-color:#3d3d35!important}
+.sx-constitution-index a{color:#c8c5ba!important}
+.sx-constitution-seal,.sx-seal-ring{border-color:#a99b7e!important;background:#1b1c18!important;color:#d2c7b1!important}
+@media(max-width:700px){.sx-community-top{gap:12px!important;flex-wrap:wrap!important}.sx-community-top nav{width:100%;overflow-x:auto!important;white-space:nowrap!important}.sx-community-top nav a{white-space:nowrap!important}.sx-community-footer{gap:10px!important;flex-direction:column!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
